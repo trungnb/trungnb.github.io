@@ -19,6 +19,7 @@ I am a dentist and researcher working on **CBCT, 3D dental imaging, and quantita
 * **Exploratory AI and software:** 3D imaging pipelines, synthetic tabular data, and [PeriApicaI](https://periapical.ai.studio), an experimental non-clinical educational prototype.
 
 ### Recent updates
+* **November 2026:** Joined the Vingroup Applied AI Talent Program (AI in Action), Cohort V, at VinUniversity; working on PeriSynth, a three-person team project on periapical radiographs.
 * **2026:** Released PeriApicaI and received [Silver Tier (Top 500), AI Riser Vietnam](/files/AI_Riser_Vietnam_2026_Top_500_Nguyen_Bao_Trung.pdf).
 * **December 2025:** Completed an MSc thesis on CBCT upper-airway analysis in obstructive sleep apnoea.
 * **2025:** Published first-author and co-authored CBCT studies in *Vietnam Medical Journal* ([airway](https://doi.org/10.51298/vmj.v553i3.15486); [premolar bone](https://doi.org/10.51298/vmj.v555i3.16172)).
