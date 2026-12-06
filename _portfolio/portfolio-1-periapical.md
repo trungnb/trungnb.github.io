@@ -8,6 +8,7 @@ date: 2026-08-01
 ---
 
 **Live URL:** [https://periapical.ai.studio](https://periapical.ai.studio)  
+**Period:** Aug–Oct 2026; development paused since October 2026  
 **Tools:** Google Gemini API (multimodal LLMs); I designed the workflow, the prompts and the review logic; the code was written with AI assistance  
 
 ### Overview

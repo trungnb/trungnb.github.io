@@ -8,6 +8,7 @@ lang: vi
 permalink: /vi/portfolio/portfolio-1-periapical/
 ---
 **Đường dẫn dự án:** [https://periapical.ai.studio](https://periapical.ai.studio)  
+**Thời gian:** 08–10/2026; tạm dừng phát triển từ 10/2026  
 **Công cụ:** Google Gemini API (LLM đa phương thức); quy trình, prompt và logic rà soát do mình thiết kế; mã nguồn viết với sự hỗ trợ của AI  
 
 ### Tổng quan
