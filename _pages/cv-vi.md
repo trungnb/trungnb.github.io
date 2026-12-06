@@ -39,7 +39,7 @@ author_profile: true
 * **Giải Nhì, Đề tài Nghiên cứu Khoa học Xuất sắc** (2022) — TTH Group, cho nghiên cứu nhu cầu phẫu thuật chỉnh hình xương hàm bằng chỉ số IOFTN.
 
 ## Dự án nghiên cứu và phần mềm tiêu biểu
-* **PeriSynth** (11/2026–nay): Dự án nhóm 3 người, AI20K Build Phase. Quy trình vẽ lại mào xương ổ trên ảnh X-quang cận chóp thật (phân đoạn bằng U-Net, đặt mức mào xương theo quy tắc hình học, inpainting cGAN trong vùng mặt nạ và một mô hình đo độc lập kiểm tra từng ảnh) để bổ sung ví dụ tiêu xương nặng cho benchmark bộ phân loại. Không dùng để chẩn đoán; tiêu chí thành công đặt trước của benchmark chưa đạt.
+* **[PeriSynth](https://c5-app-t141.perisynth.io.vn)** (11/2026–nay): Dự án nhóm 3 người, AI20K Build Phase. Quy trình vẽ lại mào xương ổ trên ảnh X-quang cận chóp thật (phân đoạn bằng U-Net, đặt mức mào xương theo quy tắc hình học, inpainting cGAN trong vùng mặt nạ và một mô hình đo độc lập kiểm tra từng ảnh) để bổ sung ví dụ tiêu xương nặng cho benchmark bộ phân loại. Không dùng để chẩn đoán; tiêu chí thành công đặt trước của benchmark chưa đạt.
 * **[PeriApicaI](https://periapical.ai.studio)** (08–10/2026): Prototype hỗ trợ phản hồi ảnh cận chóp bằng AI; chưa được thẩm định lâm sàng và không phải thiết bị y tế.
 * **[Hình thái vùng chuyển tiếp thân–chân răng](https://github.com/trungnb/Crown-Root-Transition-Morphometrics)** (07/2026): Prototype CT hai ca dùng profile cường độ lớp vỏ ngoài để suy ra proxy thử nghiệm cho vùng chuyển tiếp thân–chân răng.
 * **[Phân tích hình dạng sọ mặt 3D-to-2D](https://github.com/trungnb/3D-Craniofacial-Pipeline)** (07/2026): Proof-of-concept hai CBCT, so sánh hình chiếu đa hướng với mask 3D để khảo sát tính lặp lại và chi phí tính toán.

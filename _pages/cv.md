@@ -41,7 +41,7 @@ redirect_from:
 * **Second Prize, Outstanding Scientific Research Project** (2022) — TTH Group, for a clinical study of orthognathic-surgery treatment need using the IOFTN index.
 
 ## Selected research and software projects
-* **PeriSynth** (Nov 2026–present): Three-person team project, AI20K Build Phase. A pipeline that redraws the alveolar crest on real periapical radiographs (U-Net segmentation, geometric crest placement, cGAN inpainting inside a mask, and an independent measuring model that checks every image) to add severe bone-loss examples for a classifier benchmark. Not for diagnosis; the pre-set benchmark success rule is not yet met.
+* **[PeriSynth](https://c5-app-t141.perisynth.io.vn)** (Nov 2026–present): Three-person team project, AI20K Build Phase. A pipeline that redraws the alveolar crest on real periapical radiographs (U-Net segmentation, geometric crest placement, cGAN inpainting inside a mask, and an independent measuring model that checks every image) to add severe bone-loss examples for a classifier benchmark. Not for diagnosis; the pre-set benchmark success rule is not yet met.
 * **[PeriApicaI](https://periapical.ai.studio)** (Aug–Oct 2026): Experimental AI-assisted prototype for periapical-radiograph feedback; not clinically validated or a medical device.
 * **[Crown–Root Transition Morphometrics](https://github.com/trungnb/Crown-Root-Transition-Morphometrics)** (Jul 2026): Two-case CT prototype using outer-shell intensity profiles to derive an exploratory crown–root transition proxy.
 * **[3D-to-2D Craniofacial Shape Analysis](https://github.com/trungnb/3D-Craniofacial-Pipeline)** (Jul 2026): Two-CBCT proof-of-concept comparing compact multi-view projections with 3D masks for repeatability and computational-cost checks.
