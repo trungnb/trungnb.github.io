@@ -13,12 +13,12 @@ redirect_from:
 
 I am a dentist and researcher working on **CBCT, 3D dental imaging, and quantitative analysis**. I hold an MSc in Odonto-Stomatology from the University of Medicine and Pharmacy at Ho Chi Minh City and an MD in Odonto-Stomatology from Hue University. My clinical background in oral surgery and implantology informs research on image-based anatomy and measurement.
 
-### Research focus
+## Research focus
 * **CBCT and 3D morphometrics:** upper-airway and dentoalveolar anatomy, with exploratory crown–root transition analysis.
 * **Quantitative methods:** reproducible data cleaning, statistical analysis, and visualisation in R and Python.
 * **Exploratory AI and software:** 3D imaging pipelines, synthetic tabular data, and [PeriApicaI](https://periapical.ai.studio), an experimental non-clinical educational prototype.
 
-### Recent updates
+## Recent updates
 * **November 2026:** Joined the Vingroup Applied AI Talent Program (AI in Action), Cohort V, at VinUniversity; working on [PeriSynth](https://c5-app-t141.perisynth.io.vn), a three-person team project on periapical radiographs.
 * **2026:** Released PeriApicaI and received [Silver Tier (Top 500), AI Riser Vietnam](/files/AI_Riser_Vietnam_2026_Top_500_Nguyen_Bao_Trung.pdf).
 * **December 2025:** Completed an MSc thesis on CBCT upper-airway analysis in obstructive sleep apnoea.

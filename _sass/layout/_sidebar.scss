@@ -183,6 +183,7 @@
 
 .author__name {
   margin: 0;
+  font-weight: bold;
 
   @include breakpoint($large) {
     margin-top: 10px;
@@ -192,6 +193,7 @@
 .sidebar .author__name {
   font-family: $sans-serif;
   font-size: $type-size-5;
+  line-height: 1.2;
 }
 
 .sidebar .author__desktop {

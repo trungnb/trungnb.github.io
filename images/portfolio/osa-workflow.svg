@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="758" viewBox="0 0 900 758" role="img" aria-labelledby="t d">
+<title id="t">MSc thesis R workflow</title>
+<desc id="d">DATA → DATA HANDLING → ANALYSIS → FIGURES → OUTPUT → BOUNDARY</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="758" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">DATA</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">CBCT upper-airway measurements</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">11 subjects with and without OSA</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">DATA HANDLING</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">R (dplyr, tidyr) in a</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">reproducible RMarkdown workflow</text>
+<line x1="450" y1="240" x2="450" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M444,265 L450,274 L456,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">ANALYSIS</text>
+<text x="450" y="323" text-anchor="middle" font-size="15" fill="#17324D">Two-group and categorical comparisons;</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">effect sizes (effsize)</text>
+<line x1="450" y1="362" x2="450" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M444,387 L450,396 L456,387 Z" fill="#17324D"/>
+<rect x="30" y="396" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">FIGURES</text>
+<text x="450" y="445" text-anchor="middle" font-size="15" fill="#17324D">ggplot2 and ggpubr</text>
+<text x="450" y="465" text-anchor="middle" font-size="15" fill="#17324D">publication figures</text>
+<line x1="450" y1="484" x2="450" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M444,509 L450,518 L456,509 Z" fill="#17324D"/>
+<rect x="30" y="518" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="547" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">OUTPUT</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#FFFFFF">MSc thesis and a case-series article</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#FFFFFF">in Vietnam Medical Journal (2025)</text>
+<line x1="450" y1="606" x2="450" y2="633" stroke="#17324D" stroke-width="1.6"/><path d="M444,631 L450,640 L456,631 Z" fill="#17324D"/>
+<rect x="30" y="640" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="669" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">BOUNDARY</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">Small case series; patient data and code</text>
+<text x="450" y="709" text-anchor="middle" font-size="15" fill="#17324D">are not public</text>
+</svg>

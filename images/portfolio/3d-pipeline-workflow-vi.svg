@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="758" viewBox="0 0 900 758" role="img" aria-labelledby="t d">
+<title id="t">Quy trình phân tích sọ mặt 3D-to-2D</title>
+<desc id="d">CÂU HỎI → QUY TRÌNH → BIỂU DIỄN → TÍNH LẶP LẠI / GIỮA HAI CA → KẾT QUẢ ĐÃ LƯU → GIỚI HẠN</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="758" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#FFFFFF" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#17324D" font-weight="700">CÂU HỎI</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Giải phẫu sọ mặt đã phân đoạn có thể rút gọn</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">thành hình chiếu đa hướng để so sánh thăm dò?</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">QUY TRÌNH</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">NIfTI → TotalSegmentator</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">mask sọ mặt và răng</text>
+<line x1="450" y1="240" x2="450" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M444,265 L450,274 L456,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">BIỂU DIỄN</text>
+<text x="450" y="323" text-anchor="middle" font-size="15" fill="#17324D">Hình chiếu cực đại theo ba hướng</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">axial, coronal và sagittal</text>
+<line x1="234" y1="362" x2="234" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M228,387 L234,396 L240,387 Z" fill="#17324D"/>
+<line x1="666" y1="362" x2="666" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M660,387 L666,396 L672,387 Z" fill="#17324D"/>
+<rect x="30" y="396" width="408" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="234" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">TÍNH LẶP LẠI</text>
+<text x="234" y="445" text-anchor="middle" font-size="15" fill="#17324D">Cùng một phim, lượt 1 và lượt 2</text>
+<text x="234" y="465" text-anchor="middle" font-size="15" fill="#17324D">Dice / IoU trực tiếp</text>
+<rect x="462" y="396" width="408" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="666" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">GIỮA HAI CA</text>
+<text x="666" y="445" text-anchor="middle" font-size="15" fill="#17324D">Person1 và Person2</text>
+<text x="666" y="465" text-anchor="middle" font-size="15" fill="#17324D">lấy mẫu lại / đổi cỡ → Dice / IoU</text>
+<line x1="234" y1="484" x2="234" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M228,509 L234,518 L240,509 Z" fill="#17324D"/>
+<line x1="666" y1="484" x2="666" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M660,509 L666,518 L672,509 Z" fill="#17324D"/>
+<rect x="30" y="518" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="547" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">KẾT QUẢ ĐÃ LƯU</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#FFFFFF">Hai lượt lặp gần như trùng nhau;</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#FFFFFF">đầu ra đã lưu nhỏ hơn; so sánh đã lưu nhanh hơn</text>
+<line x1="450" y1="606" x2="450" y2="633" stroke="#17324D" stroke-width="1.6"/><path d="M444,631 L450,640 L456,631 Z" fill="#17324D"/>
+<rect x="30" y="640" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="669" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">GIỚI HẠN</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">Chưa đồng chỉnh giải phẫu hay chuẩn hoá tư thế;</text>
+<text x="450" y="709" text-anchor="middle" font-size="15" fill="#17324D">chưa thẩm định độ chính xác nhận dạng</text>
+</svg>

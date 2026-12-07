@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="758" viewBox="0 0 900 758" role="img" aria-labelledby="t d">
+<title id="t">3D-to-2D craniofacial pipeline</title>
+<desc id="d">QUESTION → PIPELINE → REPRESENTATION → REPEATABILITY / BETWEEN CASES → SAVED EVIDENCE → BOUNDARY</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="758" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#FFFFFF" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#17324D" font-weight="700">QUESTION</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Can segmented craniofacial anatomy be reduced to</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">compact multi-view silhouettes for exploratory comparison?</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">PIPELINE</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">NIfTI → TotalSegmentator</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">craniofacial and dental masks</text>
+<line x1="450" y1="240" x2="450" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M444,265 L450,274 L456,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">REPRESENTATION</text>
+<text x="450" y="323" text-anchor="middle" font-size="15" fill="#17324D">Axial, coronal and sagittal</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">maximum projections</text>
+<line x1="234" y1="362" x2="234" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M228,387 L234,396 L240,387 Z" fill="#17324D"/>
+<line x1="666" y1="362" x2="666" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M660,387 L666,396 L672,387 Z" fill="#17324D"/>
+<rect x="30" y="396" width="408" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="234" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">REPEATABILITY</text>
+<text x="234" y="445" text-anchor="middle" font-size="15" fill="#17324D">Same scan, run 1 vs run 2</text>
+<text x="234" y="465" text-anchor="middle" font-size="15" fill="#17324D">direct Dice / IoU</text>
+<rect x="462" y="396" width="408" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="666" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">BETWEEN CASES</text>
+<text x="666" y="445" text-anchor="middle" font-size="15" fill="#17324D">Person1 vs Person2</text>
+<text x="666" y="465" text-anchor="middle" font-size="15" fill="#17324D">resample / resize → Dice / IoU</text>
+<line x1="234" y1="484" x2="234" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M228,509 L234,518 L240,509 Z" fill="#17324D"/>
+<line x1="666" y1="484" x2="666" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M660,509 L666,518 L672,509 Z" fill="#17324D"/>
+<rect x="30" y="518" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="547" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">SAVED EVIDENCE</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#FFFFFF">Near-identical repeat runs;</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#FFFFFF">smaller saved outputs; faster saved comparisons</text>
+<line x1="450" y1="606" x2="450" y2="633" stroke="#17324D" stroke-width="1.6"/><path d="M444,631 L450,640 L456,631 Z" fill="#17324D"/>
+<rect x="30" y="640" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="669" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">BOUNDARY</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">No anatomical registration or pose normalisation;</text>
+<text x="450" y="709" text-anchor="middle" font-size="15" fill="#17324D">no identification-accuracy validation</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="982" viewBox="0 0 900 982" role="img" aria-labelledby="t d">
+<title id="t">PeriSynth workflow</title>
+<desc id="d">QUESTION → SEGMENTATION → LABEL → REDRAW → PER-IMAGE CHECK → DENTIST REVIEW → CURRENT RESULT (Validation, 5 seeds) → BOUNDARY</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="982" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#FFFFFF" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#17324D" font-weight="700">QUESTION</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Can locally redrawn alveolar-crest regions improve a</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">%RBL classifier for severe bone loss (&gt;33%)?</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">SEGMENTATION</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">U-Net (ONNX): teeth, CEJ, apex, crest</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">after dentist correction of DenPAR labels</text>
+<line x1="450" y1="240" x2="450" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M444,265 L450,274 L456,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">LABEL</text>
+<text x="450" y="323" text-anchor="middle" font-size="15" fill="#17324D">A geometric rule places the new crest level</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">between CEJ and apex</text>
+<line x1="450" y1="362" x2="450" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M444,387 L450,396 L456,387 Z" fill="#17324D"/>
+<rect x="30" y="396" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">REDRAW</text>
+<text x="450" y="445" text-anchor="middle" font-size="15" fill="#17324D">SPADE cGAN inpainting inside a mask;</text>
+<text x="450" y="465" text-anchor="middle" font-size="15" fill="#17324D">pixels outside the mask must not change</text>
+<line x1="450" y1="484" x2="450" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M444,509 L450,518 L456,509 Z" fill="#17324D"/>
+<rect x="30" y="518" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="547" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">PER-IMAGE CHECK</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#17324D">Independent model M3 re-measures the crest shift;</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#17324D">at most 3 redraw attempts</text>
+<line x1="450" y1="606" x2="450" y2="633" stroke="#17324D" stroke-width="1.6"/><path d="M444,631 L450,640 L456,631 Z" fill="#17324D"/>
+<rect x="30" y="640" width="840" height="68" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="669" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">DENTIST REVIEW</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">Images are reviewed before export</text>
+<line x1="450" y1="708" x2="450" y2="735" stroke="#17324D" stroke-width="1.6"/><path d="M444,733 L450,742 L456,733 Z" fill="#17324D"/>
+<rect x="30" y="742" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="771" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">CURRENT RESULT (Validation, 5 seeds)</text>
+<text x="450" y="791" text-anchor="middle" font-size="15" fill="#FFFFFF">Severe-group %RBL error, B minus A′: −0.09,</text>
+<text x="450" y="811" text-anchor="middle" font-size="15" fill="#FFFFFF">95% CI [−0.88; 0.72]</text>
+<line x1="450" y1="830" x2="450" y2="857" stroke="#17324D" stroke-width="1.6"/><path d="M444,855 L450,864 L456,855 Z" fill="#17324D"/>
+<rect x="30" y="864" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="893" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">BOUNDARY</text>
+<text x="450" y="913" text-anchor="middle" font-size="15" fill="#17324D">Pre-set rule FR-012 not met; Testing set held back;</text>
+<text x="450" y="933" text-anchor="middle" font-size="15" fill="#17324D">edited images are not for diagnosis</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="738" viewBox="0 0 900 738" role="img" aria-labelledby="t d">
+<title id="t">PeriApicaI review workflow</title>
+<desc id="d">SET UP → VALIDITY GATE → TECHNICAL QUALITY / CANDIDATE PATHOLOGY → HUMAN REVIEW → RECORD → BOUNDARY</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="738" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">SET UP</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Select technique, receptor</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">and target tooth</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">VALIDITY GATE</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">Upload a periapical radiograph;</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">pre-flight checks; then run either workflow</text>
+<line x1="234" y1="240" x2="234" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M228,265 L234,274 L240,265 Z" fill="#17324D"/>
+<line x1="666" y1="240" x2="666" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M660,265 L666,274 L672,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="408" height="68" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="234" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">TECHNICAL QUALITY</text>
+<text x="234" y="323" text-anchor="middle" font-size="15" fill="#17324D">11 acquisition-error classes</text>
+<rect x="462" y="274" width="408" height="68" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="666" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">CANDIDATE PATHOLOGY</text>
+<text x="666" y="323" text-anchor="middle" font-size="15" fill="#17324D">Polygon overlays</text>
+<line x1="234" y1="342" x2="234" y2="369" stroke="#17324D" stroke-width="1.6"/><path d="M228,367 L234,376 L240,367 Z" fill="#17324D"/>
+<line x1="666" y1="342" x2="666" y2="369" stroke="#17324D" stroke-width="1.6"/><path d="M660,367 L666,376 L672,367 Z" fill="#17324D"/>
+<rect x="30" y="376" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="405" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">HUMAN REVIEW</text>
+<text x="450" y="425" text-anchor="middle" font-size="15" fill="#17324D">Edit or add findings; inspect</text>
+<text x="450" y="445" text-anchor="middle" font-size="15" fill="#17324D">model provenance</text>
+<line x1="450" y1="464" x2="450" y2="491" stroke="#17324D" stroke-width="1.6"/><path d="M444,489 L450,498 L456,489 Z" fill="#17324D"/>
+<rect x="30" y="498" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="527" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">RECORD</text>
+<text x="450" y="547" text-anchor="middle" font-size="15" fill="#FFFFFF">Reviewed assessment saved;</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#FFFFFF">audit export where supported</text>
+<line x1="450" y1="586" x2="450" y2="613" stroke="#17324D" stroke-width="1.6"/><path d="M444,611 L450,620 L456,611 Z" fill="#17324D"/>
+<rect x="30" y="620" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="649" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">BOUNDARY</text>
+<text x="450" y="669" text-anchor="middle" font-size="15" fill="#17324D">Experimental educational prototype;</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">not clinically validated, not a medical device</text>
+</svg>

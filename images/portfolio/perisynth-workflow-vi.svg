@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="982" viewBox="0 0 900 982" role="img" aria-labelledby="t d">
+<title id="t">Quy trình PeriSynth</title>
+<desc id="d">CÂU HỎI → PHÂN ĐOẠN → NHÃN → VẼ LẠI → KIỂM ĐỊNH TỪNG ẢNH → BÁC SĨ DUYỆT → KẾT QUẢ HIỆN CÓ (Validation, 5 seed) → GIỚI HẠN</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="982" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#FFFFFF" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#17324D" font-weight="700">CÂU HỎI</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Vẽ lại cục bộ mào xương ổ có giúp bộ phân loại %RBL</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">tốt hơn với nhóm tiêu xương nặng (&gt;33%)?</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">PHÂN ĐOẠN</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">U-Net (ONNX): răng, CEJ, chóp, mào xương</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">sau khi bác sĩ sửa nhãn DenPAR</text>
+<line x1="450" y1="240" x2="450" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M444,265 L450,274 L456,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">NHÃN</text>
+<text x="450" y="323" text-anchor="middle" font-size="15" fill="#17324D">Quy tắc hình học đặt mức mào xương mới</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">giữa CEJ và chóp</text>
+<line x1="450" y1="362" x2="450" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M444,387 L450,396 L456,387 Z" fill="#17324D"/>
+<rect x="30" y="396" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">VẼ LẠI</text>
+<text x="450" y="445" text-anchor="middle" font-size="15" fill="#17324D">Inpainting cGAN SPADE trong vùng mặt nạ;</text>
+<text x="450" y="465" text-anchor="middle" font-size="15" fill="#17324D">điểm ảnh ngoài mặt nạ không được đổi</text>
+<line x1="450" y1="484" x2="450" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M444,509 L450,518 L456,509 Z" fill="#17324D"/>
+<rect x="30" y="518" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="547" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">KIỂM ĐỊNH TỪNG ẢNH</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#17324D">Mô hình đo độc lập M3 đo lại độ dời mào xương;</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#17324D">tối đa 3 lần vẽ lại</text>
+<line x1="450" y1="606" x2="450" y2="633" stroke="#17324D" stroke-width="1.6"/><path d="M444,631 L450,640 L456,631 Z" fill="#17324D"/>
+<rect x="30" y="640" width="840" height="68" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="669" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">BÁC SĨ DUYỆT</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">Ảnh được duyệt trước khi xuất</text>
+<line x1="450" y1="708" x2="450" y2="735" stroke="#17324D" stroke-width="1.6"/><path d="M444,733 L450,742 L456,733 Z" fill="#17324D"/>
+<rect x="30" y="742" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="771" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">KẾT QUẢ HIỆN CÓ (Validation, 5 seed)</text>
+<text x="450" y="791" text-anchor="middle" font-size="15" fill="#FFFFFF">Sai số %RBL nhóm nặng, B trừ A′: −0,09,</text>
+<text x="450" y="811" text-anchor="middle" font-size="15" fill="#FFFFFF">KTC 95% [−0,88; 0,72]</text>
+<line x1="450" y1="830" x2="450" y2="857" stroke="#17324D" stroke-width="1.6"/><path d="M444,855 L450,864 L456,855 Z" fill="#17324D"/>
+<rect x="30" y="864" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="893" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">GIỚI HẠN</text>
+<text x="450" y="913" text-anchor="middle" font-size="15" fill="#17324D">Tiêu chí FR-012 chưa đạt; tập Testing chưa mở;</text>
+<text x="450" y="933" text-anchor="middle" font-size="15" fill="#17324D">ảnh đã chỉnh sửa không dùng để chẩn đoán</text>
+</svg>

@@ -1,6 +1,4 @@
 main:
-  - title: "About"
-    url: "/"
   - title: "Publications"
     url: "/publications/"
   - title: "Projects"
@@ -9,8 +7,6 @@ main:
     url: "/cv/"
 
 main_vi:
-  - title: "Về mình"
-    url: "/vi/"
   - title: "Công bố"
     url: "/vi/publications/"
   - title: "Dự án"

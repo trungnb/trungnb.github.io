@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="656" viewBox="0 0 900 656" role="img" aria-labelledby="t d">
+<title id="t">ANSUR II synthetic-data benchmark</title>
+<desc id="d">V1 · ORIGINAL WORK → AI-ASSISTED AUDIT OF V1 → V2 · REDESIGN → V2 EVIDENCE → BOUNDARY</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="656" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">V1 · ORIGINAL WORK</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Prepare ANSUR II; CTGAN on 3 targets, ctdGAN on</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">Gender and Age group; fidelity (SDMetrics) + TRTR/TSTR utility</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="108" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">AI-ASSISTED AUDIT OF V1</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">Age-group feature selection before split;</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">unequal generator budgets; unscaled LR/SVM;</text>
+<text x="450" y="241" text-anchor="middle" font-size="15" fill="#17324D">single stochastic run</text>
+<line x1="450" y1="260" x2="450" y2="287" stroke="#17324D" stroke-width="1.6"/><path d="M444,285 L450,294 L456,285 Z" fill="#17324D"/>
+<rect x="30" y="294" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="323" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">V2 · REDESIGN</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">Pinned data, 70/30 real split; train-only feature</text>
+<text x="450" y="363" text-anchor="middle" font-size="15" fill="#17324D">selection; matched 150 epochs; scaled LR/SVM + dummy</text>
+<line x1="450" y1="382" x2="450" y2="409" stroke="#17324D" stroke-width="1.6"/><path d="M444,407 L450,416 L456,407 Z" fill="#17324D"/>
+<rect x="30" y="416" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="445" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">V2 EVIDENCE</text>
+<text x="450" y="465" text-anchor="middle" font-size="15" fill="#FFFFFF">5 seeds with 95% CI; GitHub Actions 15/15 jobs;</text>
+<text x="450" y="485" text-anchor="middle" font-size="15" fill="#FFFFFF">ctdGAN stronger, Gender gap narrows</text>
+<line x1="450" y1="504" x2="450" y2="531" stroke="#17324D" stroke-width="1.6"/><path d="M444,529 L450,538 L456,529 Z" fill="#17324D"/>
+<rect x="30" y="538" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="567" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">BOUNDARY</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#17324D">V1 and V2 not pooled; exact duplicates ≠ privacy;</text>
+<text x="450" y="607" text-anchor="middle" font-size="15" fill="#17324D">no external-validity claim</text>
+</svg>

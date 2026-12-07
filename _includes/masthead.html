@@ -26,7 +26,7 @@
       <nav id="site-nav" class="greedy-nav">
         <button><span class="navicon"></span></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
+          <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' or page.url == '/vi/' %}selected{% endif %}">
             <a href="{% if current_lang == 'vi' %}{{ base_path }}/vi/{% else %}{{ base_path }}/{% endif %}">{% if current_lang == 'vi' %}Nguyễn Bảo Trung{% else %}{{ site.title }}{% endif %}</a>
           </li>
           {% if current_lang == 'vi' %}

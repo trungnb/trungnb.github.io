@@ -15,8 +15,8 @@ lang: vi
 **Tạp chí:** *Tạp chí Y học Việt Nam*, 2025; 555(3): 303–308 (số tháng 10/2025)  
 **DOI:** [10.51298/vmj.v555i3.16172](https://doi.org/10.51298/vmj.v555i3.16172)  
 
-### Tóm tắt
+## Tóm tắt
 Đánh giá bằng CBCT về hình thái xương ổ vùng răng cối nhỏ hàm trên ở người Việt trưởng thành, gồm chiều dày bản xương ngoài và tương quan chân răng–xoang hàm.
 
-### Đóng góp
+## Đóng góp
 Đồng tác giả: trích xuất dữ liệu từ 111 phim CBCT, làm sạch và phân tích bằng R, soạn thảo và chuẩn bị hình minh hoạ.

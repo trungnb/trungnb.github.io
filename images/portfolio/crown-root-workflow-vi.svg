@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="758" viewBox="0 0 900 758" role="img" aria-labelledby="t d">
+<title id="t">Prototype vùng chuyển tiếp thân–chân răng</title>
+<desc id="d">CÂU HỎI → DỰNG PROFILE → ĐẶC TRƯNG TỪNG LÁT → TÌM KIẾM HEURISTIC → KẾT QUẢ ĐÃ LƯU → GIỚI HẠN</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="758" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#FFFFFF" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#17324D" font-weight="700">CÂU HỎI</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Profile cường độ lớp vỏ ngoài có cho</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">một proxy đo được của vùng chuyển tiếp thân–chân răng?</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">DỰNG PROFILE</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">Mask răng → lớp vỏ ngoài</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">căn theo trục chính → xoay affine</text>
+<line x1="450" y1="240" x2="450" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M444,265 L450,274 L456,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">ĐẶC TRƯNG TỪNG LÁT</text>
+<text x="450" y="323" text-anchor="middle" font-size="15" fill="#17324D">Trung bình, độ lệch chuẩn,</text>
+<text x="450" y="343" text-anchor="middle" font-size="15" fill="#17324D">nhỏ nhất và lớn nhất của cường độ</text>
+<line x1="450" y1="362" x2="450" y2="389" stroke="#17324D" stroke-width="1.6"/><path d="M444,387 L450,396 L456,387 Z" fill="#17324D"/>
+<rect x="30" y="396" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="425" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">TÌM KIẾM HEURISTIC</text>
+<text x="450" y="445" text-anchor="middle" font-size="15" fill="#17324D">Chỉ phần giữa profile;</text>
+<text x="450" y="465" text-anchor="middle" font-size="15" fill="#17324D">hai đầu ổn định và vùng chuyển tiếp có giới hạn</text>
+<line x1="450" y1="484" x2="450" y2="511" stroke="#17324D" stroke-width="1.6"/><path d="M444,509 L450,518 L456,509 Z" fill="#17324D"/>
+<rect x="30" y="518" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="547" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">KẾT QUẢ ĐÃ LƯU</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#FFFFFF">(thân + chuyển tiếp) / chân cho 16 răng</text>
+<text x="450" y="587" text-anchor="middle" font-size="15" fill="#FFFFFF">mỗi ca, hai ca; giữ cả tỉ số bất thường</text>
+<line x1="450" y1="606" x2="450" y2="633" stroke="#17324D" stroke-width="1.6"/><path d="M444,631 L450,640 L456,631 Z" fill="#17324D"/>
+<rect x="30" y="640" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="669" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">GIỚI HẠN</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">Proxy từ cường độ, không phải CEJ giải phẫu;</text>
+<text x="450" y="709" text-anchor="middle" font-size="15" fill="#17324D">không có mốc tham chiếu thủ công hay thẩm định ngoài</text>
+</svg>

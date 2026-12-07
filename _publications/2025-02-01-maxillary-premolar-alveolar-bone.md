@@ -15,8 +15,8 @@ citation: 'Ngo, A.D., <strong>Nguyen, B.T.</strong>, Vo, C.H. and Lam, D.P. (202
 **Journal:** *Vietnam Medical Journal (VMJ)*, 2025; 555(3): 303–308 (October 2025 issue)  
 **DOI:** [10.51298/vmj.v555i3.16172](https://doi.org/10.51298/vmj.v555i3.16172)  
 
-### Abstract
+## Abstract
 CBCT assessment of maxillary premolar alveolar-bone morphology in Vietnamese adults, including buccal bone thickness and root proximity to the maxillary sinus.
 
-### Contribution
+## Contribution
 Co-author: extracted data from 111 CBCT scans, cleaned and analysed data in R, drafted text, and prepared illustrations.

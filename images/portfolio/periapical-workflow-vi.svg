@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="738" viewBox="0 0 900 738" role="img" aria-labelledby="t d">
+<title id="t">Quy trình rà soát của PeriApicaI</title>
+<desc id="d">THIẾT LẬP → CỔNG HỢP LỆ → CHẤT LƯỢNG KỸ THUẬT / BỆNH LÝ NGHI NGỜ → NGƯỜI RÀ SOÁT → LƯU HỒ SƠ → GIỚI HẠN</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<rect width="900" height="738" fill="#FFFFFF"/>
+<rect x="30" y="30" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="59" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">THIẾT LẬP</text>
+<text x="450" y="79" text-anchor="middle" font-size="15" fill="#17324D">Chọn kỹ thuật, loại bộ nhận ảnh</text>
+<text x="450" y="99" text-anchor="middle" font-size="15" fill="#17324D">và răng cần chụp</text>
+<line x1="450" y1="118" x2="450" y2="145" stroke="#17324D" stroke-width="1.6"/><path d="M444,143 L450,152 L456,143 Z" fill="#17324D"/>
+<rect x="30" y="152" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="181" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">CỔNG HỢP LỆ</text>
+<text x="450" y="201" text-anchor="middle" font-size="15" fill="#17324D">Tải ảnh cận chóp lên; kiểm tra trước;</text>
+<text x="450" y="221" text-anchor="middle" font-size="15" fill="#17324D">rồi chạy một trong hai quy trình</text>
+<line x1="234" y1="240" x2="234" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M228,265 L234,274 L240,265 Z" fill="#17324D"/>
+<line x1="666" y1="240" x2="666" y2="267" stroke="#17324D" stroke-width="1.6"/><path d="M660,265 L666,274 L672,265 Z" fill="#17324D"/>
+<rect x="30" y="274" width="408" height="68" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="234" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">CHẤT LƯỢNG KỸ THUẬT</text>
+<text x="234" y="323" text-anchor="middle" font-size="15" fill="#17324D">11 nhóm lỗi chụp</text>
+<rect x="462" y="274" width="408" height="68" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="666" y="303" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">BỆNH LÝ NGHI NGỜ</text>
+<text x="666" y="323" text-anchor="middle" font-size="15" fill="#17324D">Vùng đánh dấu đa giác</text>
+<line x1="234" y1="342" x2="234" y2="369" stroke="#17324D" stroke-width="1.6"/><path d="M228,367 L234,376 L240,367 Z" fill="#17324D"/>
+<line x1="666" y1="342" x2="666" y2="369" stroke="#17324D" stroke-width="1.6"/><path d="M660,367 L666,376 L672,367 Z" fill="#17324D"/>
+<rect x="30" y="376" width="840" height="88" rx="8" fill="#EDF7F6" stroke="#168B8A" stroke-width="1.5"/>
+<text x="450" y="405" text-anchor="middle" font-size="13" fill="#0F6E6D" font-weight="700">NGƯỜI RÀ SOÁT</text>
+<text x="450" y="425" text-anchor="middle" font-size="15" fill="#17324D">Sửa hoặc thêm kết quả; xem</text>
+<text x="450" y="445" text-anchor="middle" font-size="15" fill="#17324D">nguồn gốc mô hình</text>
+<line x1="450" y1="464" x2="450" y2="491" stroke="#17324D" stroke-width="1.6"/><path d="M444,489 L450,498 L456,489 Z" fill="#17324D"/>
+<rect x="30" y="498" width="840" height="88" rx="8" fill="#17324D" stroke="#17324D" stroke-width="1.5"/>
+<text x="450" y="527" text-anchor="middle" font-size="13" fill="#A3D9D5" font-weight="700">LƯU HỒ SƠ</text>
+<text x="450" y="547" text-anchor="middle" font-size="15" fill="#FFFFFF">Lưu bản đánh giá đã rà soát;</text>
+<text x="450" y="567" text-anchor="middle" font-size="15" fill="#FFFFFF">xuất audit khi được hỗ trợ</text>
+<line x1="450" y1="586" x2="450" y2="613" stroke="#17324D" stroke-width="1.6"/><path d="M444,611 L450,620 L456,611 Z" fill="#17324D"/>
+<rect x="30" y="620" width="840" height="88" rx="8" fill="#FBEFE7" stroke="#D17845" stroke-width="1.5"/>
+<text x="450" y="649" text-anchor="middle" font-size="13" fill="#9A4E22" font-weight="700">GIỚI HẠN</text>
+<text x="450" y="669" text-anchor="middle" font-size="15" fill="#17324D">Prototype giáo dục thử nghiệm;</text>
+<text x="450" y="689" text-anchor="middle" font-size="15" fill="#17324D">chưa thẩm định lâm sàng, không phải thiết bị y tế</text>
+</svg>

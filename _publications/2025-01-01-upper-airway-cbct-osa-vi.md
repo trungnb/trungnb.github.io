@@ -15,8 +15,8 @@ lang: vi
 **Tạp chí:** *Tạp chí Y học Việt Nam*, 2025; 553(3): 267–272 (số tháng 8/2025)  
 **DOI:** [10.51298/vmj.v553i3.15486](https://doi.org/10.51298/vmj.v553i3.15486)  
 
-### Tóm tắt
+## Tóm tắt
 Nghiên cứu loạt ca bằng CBCT về số đo thể tích và diện tích cắt ngang đường thở trên ở người Việt có và không có OSA.
 
-### Đóng góp
+## Đóng góp
 Tác giả thứ nhất: thiết kế nghiên cứu, xây dựng quy trình đo, phân tích dữ liệu, viết bản thảo và chỉnh sửa.
