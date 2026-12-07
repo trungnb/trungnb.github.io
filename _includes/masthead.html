@@ -44,17 +44,13 @@
               <a href="{{ domain }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
             </li>
           {% endfor %}
-          <li class="masthead__menu-item persist tail">
-            <a href="{{ base_path }}{{ language_url }}" title="{% if current_lang == 'vi' %}Chuyển sang tiếng Anh{% else %}Switch to Vietnamese{% endif %}" style="font-weight: bold;">
-              <span style="font-size: 0.9em; text-transform: uppercase;">{% if current_lang == 'vi' %}EN{% else %}VI{% endif %}</span>
-            </a>
-          </li>
-          <li id="theme-toggle" class="masthead__menu-item persist tail">
-            <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
-          </li>
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
+  </div>
+  <div class="masthead__utils">
+    <a class="masthead__util masthead__lang" href="{{ base_path }}{{ language_url }}" hreflang="{{ target_lang }}" lang="{{ target_lang }}" title="{% if current_lang == 'vi' %}Chuyển sang tiếng Anh{% else %}Switch to Vietnamese{% endif %}">{% if current_lang == 'vi' %}EN{% else %}VI{% endif %}</a>
+    <button id="theme-toggle" class="masthead__util" type="button" aria-label="{% if current_lang == 'vi' %}Đổi giao diện sáng/tối{% else %}Toggle light/dark theme{% endif %}"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true"></i></button>
   </div>
 </div>
